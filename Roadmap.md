@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T17:48:52.227Z
+Generated: 2026-03-25T17:48:59.229Z
 
 ```mermaid
 flowchart TB
@@ -52,6 +52,7 @@ end
 subgraph M12 ["v0.9.12 (2027-01-31)"]
   style M12 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I109["Изолировать task-контекст"]:::open
   I104["Перейти на использование Enum"]:::open
   I91["Интегрировать с IS::DSL"]:::open
 end
@@ -65,7 +66,6 @@ direction TB
   I122["Перейти на хранение PID в busy"]:::open
   I119["Дублирование на пустой базе"]:::open
   I118["Кэширование / мемоизация промежуточных вычислений"]:::open
-  I109["Изолировать task-контекст"]:::open
   I101["Реализовать docker-контейнеризацию"]:::open
   I87["Добавить блочные sequel-условия"]:::open
   I77["Улучшить Graceful Shutdown — таймауты и обработка зависших процессов"]:::open
