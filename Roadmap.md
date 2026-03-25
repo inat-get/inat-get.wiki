@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T16:37:03.376Z
+Generated: 2026-03-25T17:11:11.435Z
 
 ```mermaid
 flowchart TB
@@ -85,6 +85,52 @@ I70 --> I73
 I71 --> I73
 I68 --> I73
 I69 --> I73
+
+I127 -->|sub-issue| I68
+I126 -->|sub-issue| I73
+I125 -->|sub-issue| I126
+I124 -->|sub-issue| I73
+I122 -->|sub-issue| I73
+I119 -->|sub-issue| I73
+I118 -->|sub-issue| I73
+I116 -->|sub-issue| I114
+I115 -->|sub-issue| I114
+I114 -->|sub-issue| I73
+I111 -->|sub-issue| I100
+I109 -->|sub-issue| I73
+I104 -->|sub-issue| I73
+I101 -->|sub-issue| I73
+I100 -->|sub-issue| I73
+I99 -->|sub-issue| I100
+I93 -->|sub-issue| I71
+I92 -->|sub-issue| I73
+I91 -->|sub-issue| I73
+I90 -->|sub-issue| I68
+I77 -->|sub-issue| I73
+I76 -->|sub-issue| I73
+
+linkStyle 11 stroke:#0366d6,stroke-width:2px
+linkStyle 12 stroke:#0366d6,stroke-width:2px
+linkStyle 13 stroke:#0366d6,stroke-width:2px
+linkStyle 14 stroke:#0366d6,stroke-width:2px
+linkStyle 15 stroke:#0366d6,stroke-width:2px
+linkStyle 16 stroke:#0366d6,stroke-width:2px
+linkStyle 17 stroke:#0366d6,stroke-width:2px
+linkStyle 18 stroke:#0366d6,stroke-width:2px
+linkStyle 19 stroke:#0366d6,stroke-width:2px
+linkStyle 20 stroke:#0366d6,stroke-width:2px
+linkStyle 21 stroke:#0366d6,stroke-width:2px
+linkStyle 22 stroke:#0366d6,stroke-width:2px
+linkStyle 23 stroke:#0366d6,stroke-width:2px
+linkStyle 24 stroke:#0366d6,stroke-width:2px
+linkStyle 25 stroke:#0366d6,stroke-width:2px
+linkStyle 26 stroke:#0366d6,stroke-width:2px
+linkStyle 27 stroke:#0366d6,stroke-width:2px
+linkStyle 28 stroke:#0366d6,stroke-width:2px
+linkStyle 29 stroke:#0366d6,stroke-width:2px
+linkStyle 30 stroke:#0366d6,stroke-width:2px
+linkStyle 31 stroke:#0366d6,stroke-width:2px
+linkStyle 32 stroke:#0366d6,stroke-width:2px
 
 M6 -.-> M7
 M7 -.-> M8
