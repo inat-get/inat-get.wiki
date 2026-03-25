@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T18:18:04.794Z
+Generated: 2026-03-25T18:23:05.316Z
 
 ```mermaid
 flowchart TB
@@ -89,6 +89,8 @@ direction TB
   I86("Реализовать отрисовку графиков и карт"):::open
 end
 
+I105 --> I99
+I69 --> I98
 I103 --> I98
 I105 --> I98
 I72 --> I75
@@ -117,9 +119,9 @@ linkStyle 0 stroke:#000000,stroke-width:1px
 linkStyle 1 stroke:#000000,stroke-width:1px
 linkStyle 2 stroke:#000000,stroke-width:1px
 linkStyle 3 stroke:#000000,stroke-width:1px
+linkStyle 4 stroke:#000000,stroke-width:1px
+linkStyle 5 stroke:#000000,stroke-width:1px
 
-linkStyle 4 stroke:#0366d6,stroke-width:2px
-linkStyle 5 stroke:#0366d6,stroke-width:2px
 linkStyle 6 stroke:#0366d6,stroke-width:2px
 linkStyle 7 stroke:#0366d6,stroke-width:2px
 linkStyle 8 stroke:#0366d6,stroke-width:2px
@@ -128,12 +130,14 @@ linkStyle 10 stroke:#0366d6,stroke-width:2px
 linkStyle 11 stroke:#0366d6,stroke-width:2px
 linkStyle 12 stroke:#0366d6,stroke-width:2px
 linkStyle 13 stroke:#0366d6,stroke-width:2px
+linkStyle 14 stroke:#0366d6,stroke-width:2px
+linkStyle 15 stroke:#0366d6,stroke-width:2px
 
-linkStyle 14 stroke:#666666,stroke-width:4px
-linkStyle 15 stroke:#666666,stroke-width:4px
 linkStyle 16 stroke:#666666,stroke-width:4px
 linkStyle 17 stroke:#666666,stroke-width:4px
 linkStyle 18 stroke:#666666,stroke-width:4px
 linkStyle 19 stroke:#666666,stroke-width:4px
 linkStyle 20 stroke:#666666,stroke-width:4px
+linkStyle 21 stroke:#666666,stroke-width:4px
+linkStyle 22 stroke:#666666,stroke-width:4px
 ```
