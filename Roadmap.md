@@ -1,6 +1,3 @@
-# Project Roadmap
-
-Generated: 2026-03-25T18:46:19.734Z
 
 ```mermaid
 flowchart TB
