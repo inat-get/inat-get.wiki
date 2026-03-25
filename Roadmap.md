@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T17:49:08.106Z
+Generated: 2026-03-25T17:49:15.342Z
 
 ```mermaid
 flowchart TB
@@ -52,6 +52,7 @@ end
 subgraph M12 ["v0.9.12 (2027-01-31)"]
   style M12 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I125["Вынести логику merge из условий"]:::open
   I124["Подумать о реогранизации транзакций"]:::open
   I122["Перейти на хранение PID в busy"]:::open
   I109["Изолировать task-контекст"]:::open
@@ -63,7 +64,6 @@ subgraph M9 ["v1.0 (2027-03-31)"]
   style M9 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I126["Рефакторинг условий"]:::open
-  I125["Вынести логику merge из условий"]:::open
   I119["Дублирование на пустой базе"]:::open
   I118["Кэширование / мемоизация промежуточных вычислений"]:::open
   I101["Реализовать docker-контейнеризацию"]:::open
