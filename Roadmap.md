@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T17:43:25.900Z
+Generated: 2026-03-25T17:47:59.554Z
 
 ```mermaid
 flowchart TB
@@ -19,7 +19,7 @@ direction TB
 end
 
 subgraph M7 ["v0.9.6 (2026-08-31)"]
-  style M7 fill:#fff3e0,stroke:#333,stroke-width:2px
+  style M7 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I105["Отрефакторить хелперы..."]:::open
   I103["Реализовать запросы по охранным статусам"]:::open
@@ -31,7 +31,7 @@ direction TB
 end
 
 subgraph M8 ["v0.9.8 (2026-10-31)"]
-  style M8 fill:#f3e5f5,stroke:#333,stroke-width:2px
+  style M8 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I93["Сделать функции словесного описания периодов"]:::open
   I75["Реализовать команду `--info` для диагностики состояния системы"]:::open
@@ -49,8 +49,13 @@ direction TB
   I92["Выделить логику логирования в is-loggers"]:::open
 end
 
+subgraph M12 ["v0.9.12 (2027-01-31)"]
+  style M12 fill:#e1f5fe,stroke:#333,stroke-width:2px
+direction TB
+end
+
 subgraph M9 ["v1.0 (2027-03-31)"]
-  style M9 fill:#fff3e0,stroke:#333,stroke-width:2px
+  style M9 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I126["Рефакторинг условий"]:::open
   I125["Вынести логику merge из условий"]:::open
@@ -70,7 +75,7 @@ direction TB
 end
 
 subgraph M10 ["v1.2 (2027-08-31)"]
-  style M10 fill:#f3e5f5,stroke:#333,stroke-width:2px
+  style M10 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I121["Работа через прокси, включая SOCKS"]:::open
   I117["Подумать о кэшировании «с вычитанием»"]:::open
@@ -140,6 +145,7 @@ linkStyle 32 stroke:#0366d6,stroke-width:2px
 M6 -.-> M7
 M7 -.-> M8
 M8 -.-> M11
-M11 -.-> M9
+M11 -.-> M12
+M12 -.-> M9
 M9 -.-> M10
 ```
