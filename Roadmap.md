@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T18:39:18.540Z
+Generated: 2026-03-25T18:46:19.734Z
 
 ```mermaid
 flowchart TB
@@ -71,6 +71,7 @@ end
 subgraph M9 ["v1.0 (2027-03-31)"]
   style M9 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I121("Работа через прокси, включая SOCKS"):::open
   I118("Кэширование / мемоизация промежуточных вычислений"):::open
   I101("Реализовать docker-контейнеризацию"):::open
   I87("Добавить блочные sequel-условия"):::open
@@ -82,7 +83,6 @@ end
 subgraph M10 ["v1.2 (2027-08-31)"]
   style M10 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
-  I121("Работа через прокси, включая SOCKS"):::open
   I117("Подумать о кэшировании «с вычитанием»"):::open
   I97("Реализовать таксономическую группировку по заданному уровню"):::closed
   I88("Попробовать реализовать общие блочные условия"):::open
@@ -180,6 +180,7 @@ click I124 href "https://github.com/inat-get/inat-get/issues/124"
 click I122 href "https://github.com/inat-get/inat-get/issues/122"
 click I119 href "https://github.com/inat-get/inat-get/issues/119"
 click M9 href "https://github.com/inat-get/inat-get/milestone/9"
+click I121 href "https://github.com/inat-get/inat-get/issues/121"
 click I118 href "https://github.com/inat-get/inat-get/issues/118"
 click I101 href "https://github.com/inat-get/inat-get/issues/101"
 click I87 href "https://github.com/inat-get/inat-get/issues/87"
@@ -187,7 +188,6 @@ click I77 href "https://github.com/inat-get/inat-get/issues/77"
 click I76 href "https://github.com/inat-get/inat-get/issues/76"
 click I73 href "https://github.com/inat-get/inat-get/issues/73"
 click M10 href "https://github.com/inat-get/inat-get/milestone/10"
-click I121 href "https://github.com/inat-get/inat-get/issues/121"
 click I117 href "https://github.com/inat-get/inat-get/issues/117"
 click I97 href "https://github.com/inat-get/inat-get/issues/97"
 click I88 href "https://github.com/inat-get/inat-get/issues/88"
