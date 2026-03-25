@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T17:27:21.765Z
+Generated: 2026-03-25T17:33:26.862Z
 
 ```mermaid
 flowchart TB
@@ -91,28 +91,28 @@ I71 --> I73
 I68 --> I73
 I69 --> I73
 
-I127 -->|sub-issue| I68
-I126 -->|sub-issue| I73
-I125 -->|sub-issue| I126
-I124 -->|sub-issue| I73
-I122 -->|sub-issue| I73
-I119 -->|sub-issue| I73
-I118 -->|sub-issue| I73
-I116 -->|sub-issue| I114
-I115 -->|sub-issue| I114
-I114 -->|sub-issue| I73
-I111 -->|sub-issue| I100
-I109 -->|sub-issue| I73
-I104 -->|sub-issue| I73
-I101 -->|sub-issue| I73
-I100 -->|sub-issue| I73
-I99 -->|sub-issue| I100
-I93 -->|sub-issue| I71
-I92 -->|sub-issue| I73
-I91 -->|sub-issue| I73
-I90 -->|sub-issue| I68
-I77 -->|sub-issue| I73
-I76 -->|sub-issue| I73
+I127 --> I68
+I126 --> I73
+I125 --> I126
+I124 --> I73
+I122 --> I73
+I119 --> I73
+I118 --> I73
+I116 --> I114
+I115 --> I114
+I114 --> I73
+I111 --> I100
+I109 --> I73
+I104 --> I73
+I101 --> I73
+I100 --> I73
+I99 --> I100
+I93 --> I71
+I92 --> I73
+I91 --> I73
+I90 --> I68
+I77 --> I73
+I76 --> I73
 
 linkStyle 11 stroke:#0366d6,stroke-width:2px
 linkStyle 12 stroke:#0366d6,stroke-width:2px
