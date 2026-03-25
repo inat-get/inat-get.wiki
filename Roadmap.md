@@ -1,13 +1,13 @@
 # Project Roadmap
 
-Generated: 2026-03-25T17:11:11.435Z
+Generated: 2026-03-25T17:27:21.765Z
 
 ```mermaid
 flowchart TB
 classDef open fill:#2da44e,color:#fff,stroke:#fff
 classDef closed fill:#57606a,color:#fff,stroke:#fff
 
-subgraph M6 ["v0.9.4 (2026-08-31)"]
+subgraph M6 ["v0.9.4 (2026-05-31)"]
   style M6 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I127["Ручное нагрузочное тестирование и оптимизация"]:::open
@@ -18,7 +18,7 @@ direction TB
   I68["Расширить покрытие тестами и стабилизировать API"]:::open
 end
 
-subgraph M7 ["v0.9.6 (2026-10-31)"]
+subgraph M7 ["v0.9.6 (2026-08-31)"]
   style M7 fill:#fff3e0,stroke:#333,stroke-width:2px
 direction TB
   I105["Отрефакторить хелперы..."]:::open
@@ -30,7 +30,7 @@ direction TB
   I69["Реализовать полноценную поддержку запросов identifications"]:::open
 end
 
-subgraph M8 ["v0.9.8 (2026-12-31)"]
+subgraph M8 ["v0.9.8 (2026-10-31)"]
   style M8 fill:#f3e5f5,stroke:#333,stroke-width:2px
 direction TB
   I93["Сделать функции словесного описания периодов"]:::open
@@ -39,8 +39,18 @@ direction TB
   I71["Создать расширяемую систему отчётов с поддержкой разных форматов"]:::open
 end
 
+subgraph M11 ["v0.9.10 (2026-12-31)"]
+  style M11 fill:#e1f5fe,stroke:#333,stroke-width:2px
+direction TB
+  I116["Сделать двойной прогресс — для получения и обработки данных отдельно"]:::open
+  I114["Отображать статус обработки"]:::open
+  I111["Реализовать перехват предупреждений"]:::open
+  I100["Реализовать полноценную обработку ошибок"]:::open
+  I92["Выделить логику логирования в is-loggers"]:::open
+end
+
 subgraph M9 ["v1.0 (2027-03-31)"]
-  style M9 fill:#e1f5fe,stroke:#333,stroke-width:2px
+  style M9 fill:#fff3e0,stroke:#333,stroke-width:2px
 direction TB
   I126["Рефакторинг условий"]:::open
   I125["Вынести логику merge из условий"]:::open
@@ -48,14 +58,9 @@ direction TB
   I122["Перейти на хранение PID в busy"]:::open
   I119["Дублирование на пустой базе"]:::open
   I118["Кэширование / мемоизация промежуточных вычислений"]:::open
-  I116["Сделать двойной прогресс — для получения и обработки данных отдельно"]:::open
-  I114["Отображать статус обработки"]:::open
-  I111["Реализовать перехват предупреждений"]:::open
   I109["Изолировать task-контекст"]:::open
   I104["Перейти на использование Enum"]:::open
   I101["Реализовать docker-контейнеризацию"]:::open
-  I100["Реализовать полноценную обработку ошибок"]:::open
-  I92["Выделить логику логирования в is-loggers"]:::open
   I91["Интегрировать с IS::DSL"]:::open
   I87["Добавить блочные sequel-условия"]:::open
   I77["Улучшить Graceful Shutdown — таймауты и обработка зависших процессов"]:::open
@@ -65,7 +70,7 @@ direction TB
 end
 
 subgraph M10 ["v1.2 (2027-08-31)"]
-  style M10 fill:#fff3e0,stroke:#333,stroke-width:2px
+  style M10 fill:#f3e5f5,stroke:#333,stroke-width:2px
 direction TB
   I121["Работа через прокси, включая SOCKS"]:::open
   I117["Подумать о кэшировании «с вычитанием»"]:::open
@@ -134,6 +139,7 @@ linkStyle 32 stroke:#0366d6,stroke-width:2px
 
 M6 -.-> M7
 M7 -.-> M8
-M8 -.-> M9
+M8 -.-> M11
+M11 -.-> M9
 M9 -.-> M10
 ```
