@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T18:09:20.864Z
+Generated: 2026-03-25T18:10:08.347Z
 
 ```mermaid
 flowchart TB
@@ -54,8 +54,6 @@ subgraph M12 ["v0.9.12 (2027-01-31)"]
 direction TB
   I126["Рефакторинг условий"]:::open
   I125["Вынести логику merge из условий"]:::open
-  I124["Подумать о реогранизации транзакций"]:::open
-  I122["Перейти на хранение PID в busy"]:::open
   I109["Изолировать task-контекст"]:::open
   I104["Перейти на использование Enum"]:::open
   I91["Интегрировать с IS::DSL"]:::open
@@ -65,12 +63,14 @@ end
 subgraph M13 ["v0.9.14 (2027-02-28)"]
   style M13 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I124["Подумать о реогранизации транзакций"]:::open
+  I122["Перейти на хранение PID в busy"]:::open
+  I119["Дублирование на пустой базе"]:::open
 end
 
 subgraph M9 ["v1.0 (2027-03-31)"]
   style M9 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
-  I119["Дублирование на пустой базе"]:::open
   I118["Кэширование / мемоизация промежуточных вычислений"]:::open
   I101["Реализовать docker-контейнеризацию"]:::open
   I87["Добавить блочные sequel-условия"]:::open
@@ -96,7 +96,6 @@ I91 --> I66
 
 I127 -->|sub-issue| I68
 I125 -->|sub-issue| I126
-I119 -->|sub-issue| I73
 I118 -->|sub-issue| I73
 I116 -->|sub-issue| I114
 I111 -->|sub-issue| I100
@@ -129,13 +128,12 @@ linkStyle 10 stroke:#0366d6,stroke-width:2px
 linkStyle 11 stroke:#0366d6,stroke-width:2px
 linkStyle 12 stroke:#0366d6,stroke-width:2px
 linkStyle 13 stroke:#0366d6,stroke-width:2px
-linkStyle 14 stroke:#0366d6,stroke-width:2px
 
+linkStyle 14 stroke:#666666,stroke-width:4px
 linkStyle 15 stroke:#666666,stroke-width:4px
 linkStyle 16 stroke:#666666,stroke-width:4px
 linkStyle 17 stroke:#666666,stroke-width:4px
 linkStyle 18 stroke:#666666,stroke-width:4px
 linkStyle 19 stroke:#666666,stroke-width:4px
 linkStyle 20 stroke:#666666,stroke-width:4px
-linkStyle 21 stroke:#666666,stroke-width:4px
 ```
