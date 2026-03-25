@@ -1,6 +1,6 @@
 # Project Roadmap
 
-Generated: 2026-03-25T18:23:05.316Z
+Generated: 2026-03-25T18:39:18.540Z
 
 ```mermaid
 flowchart TB
@@ -140,4 +140,56 @@ linkStyle 19 stroke:#666666,stroke-width:4px
 linkStyle 20 stroke:#666666,stroke-width:4px
 linkStyle 21 stroke:#666666,stroke-width:4px
 linkStyle 22 stroke:#666666,stroke-width:4px
+
+%% Clickable links
+click M6 href "https://github.com/inat-get/inat-get/milestone/6"
+click I127 href "https://github.com/inat-get/inat-get/issues/127"
+click I115 href "https://github.com/inat-get/inat-get/issues/115"
+click I112 href "https://github.com/inat-get/inat-get/issues/112"
+click I110 href "https://github.com/inat-get/inat-get/issues/110"
+click I90 href "https://github.com/inat-get/inat-get/issues/90"
+click I68 href "https://github.com/inat-get/inat-get/issues/68"
+click M7 href "https://github.com/inat-get/inat-get/milestone/7"
+click I105 href "https://github.com/inat-get/inat-get/issues/105"
+click I103 href "https://github.com/inat-get/inat-get/issues/103"
+click I99 href "https://github.com/inat-get/inat-get/issues/99"
+click I98 href "https://github.com/inat-get/inat-get/issues/98"
+click I94 href "https://github.com/inat-get/inat-get/issues/94"
+click I70 href "https://github.com/inat-get/inat-get/issues/70"
+click I69 href "https://github.com/inat-get/inat-get/issues/69"
+click M8 href "https://github.com/inat-get/inat-get/milestone/8"
+click I93 href "https://github.com/inat-get/inat-get/issues/93"
+click I75 href "https://github.com/inat-get/inat-get/issues/75"
+click I72 href "https://github.com/inat-get/inat-get/issues/72"
+click I71 href "https://github.com/inat-get/inat-get/issues/71"
+click M11 href "https://github.com/inat-get/inat-get/milestone/11"
+click I116 href "https://github.com/inat-get/inat-get/issues/116"
+click I114 href "https://github.com/inat-get/inat-get/issues/114"
+click I111 href "https://github.com/inat-get/inat-get/issues/111"
+click I100 href "https://github.com/inat-get/inat-get/issues/100"
+click I92 href "https://github.com/inat-get/inat-get/issues/92"
+click M12 href "https://github.com/inat-get/inat-get/milestone/12"
+click I126 href "https://github.com/inat-get/inat-get/issues/126"
+click I125 href "https://github.com/inat-get/inat-get/issues/125"
+click I109 href "https://github.com/inat-get/inat-get/issues/109"
+click I104 href "https://github.com/inat-get/inat-get/issues/104"
+click I91 href "https://github.com/inat-get/inat-get/issues/91"
+click I66 href "https://github.com/inat-get/inat-get/issues/66"
+click M13 href "https://github.com/inat-get/inat-get/milestone/13"
+click I124 href "https://github.com/inat-get/inat-get/issues/124"
+click I122 href "https://github.com/inat-get/inat-get/issues/122"
+click I119 href "https://github.com/inat-get/inat-get/issues/119"
+click M9 href "https://github.com/inat-get/inat-get/milestone/9"
+click I118 href "https://github.com/inat-get/inat-get/issues/118"
+click I101 href "https://github.com/inat-get/inat-get/issues/101"
+click I87 href "https://github.com/inat-get/inat-get/issues/87"
+click I77 href "https://github.com/inat-get/inat-get/issues/77"
+click I76 href "https://github.com/inat-get/inat-get/issues/76"
+click I73 href "https://github.com/inat-get/inat-get/issues/73"
+click M10 href "https://github.com/inat-get/inat-get/milestone/10"
+click I121 href "https://github.com/inat-get/inat-get/issues/121"
+click I117 href "https://github.com/inat-get/inat-get/issues/117"
+click I97 href "https://github.com/inat-get/inat-get/issues/97"
+click I88 href "https://github.com/inat-get/inat-get/issues/88"
+click I86 href "https://github.com/inat-get/inat-get/issues/86"
 ```
