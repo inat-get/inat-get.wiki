@@ -86,6 +86,7 @@ direction TB
   I86("Реализовать отрисовку графиков и карт"):::open
 end
 
+I105 --> I103
 I105 --> I99
 I69 --> I98
 I103 --> I98
@@ -118,8 +119,8 @@ linkStyle 2 stroke:#000000,stroke-width:1px
 linkStyle 3 stroke:#000000,stroke-width:1px
 linkStyle 4 stroke:#000000,stroke-width:1px
 linkStyle 5 stroke:#000000,stroke-width:1px
+linkStyle 6 stroke:#000000,stroke-width:1px
 
-linkStyle 6 stroke:#0366d6,stroke-width:2px
 linkStyle 7 stroke:#0366d6,stroke-width:2px
 linkStyle 8 stroke:#0366d6,stroke-width:2px
 linkStyle 9 stroke:#0366d6,stroke-width:2px
@@ -129,14 +130,15 @@ linkStyle 12 stroke:#0366d6,stroke-width:2px
 linkStyle 13 stroke:#0366d6,stroke-width:2px
 linkStyle 14 stroke:#0366d6,stroke-width:2px
 linkStyle 15 stroke:#0366d6,stroke-width:2px
+linkStyle 16 stroke:#0366d6,stroke-width:2px
 
-linkStyle 16 stroke:#666666,stroke-width:4px
 linkStyle 17 stroke:#666666,stroke-width:4px
 linkStyle 18 stroke:#666666,stroke-width:4px
 linkStyle 19 stroke:#666666,stroke-width:4px
 linkStyle 20 stroke:#666666,stroke-width:4px
 linkStyle 21 stroke:#666666,stroke-width:4px
 linkStyle 22 stroke:#666666,stroke-width:4px
+linkStyle 23 stroke:#666666,stroke-width:4px
 
 %% Clickable links
 click M6 href "https://github.com/inat-get/inat-get/milestone/6"
