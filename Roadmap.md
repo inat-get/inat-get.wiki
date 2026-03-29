@@ -7,7 +7,7 @@ classDef closed fill:#57606a,color:#fff,stroke:#fff
 subgraph M6 ["v0.9.4 (2026-05-31)"]
   style M6 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
-  I128("Пофиксить работу с логами"):::open
+  I128("Пофиксить работу с логами"):::open
   I127("Ручное нагрузочное тестирование и оптимизация"):::open
   I115("Добавлять обработку #40;из каждого `each`#41; в общий прогресс"):::closed
   I112("Разрулить узкое место"):::closed
