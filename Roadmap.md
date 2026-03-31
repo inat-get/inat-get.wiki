@@ -9,7 +9,6 @@ subgraph M6 ["v0.9.4 (2026-05-31)"]
 direction TB
   I128("Пофиксить работу с логами"):::open
   I127("Ручное нагрузочное тестирование и оптимизация"):::open
-  I115("Добавлять обработку #40;из каждого `each`#41; в общий прогресс"):::closed
   I112("Разрулить узкое место"):::closed
   I110("Кэшировать разбиения в датасетах"):::open
   I90("Покрыть тестами особый случай — трансляция проектов"):::open
@@ -42,6 +41,7 @@ subgraph M11 ["v0.9.10 (2026-12-31)"]
   style M11 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
   I116("Сделать двойной прогресс — для получения и обработки данных отдельно"):::open
+  I115("Добавлять обработку #40;из каждого `each`#41; в общий прогресс"):::closed
   I114("Отображать статус обработки"):::open
   I111("Реализовать перехват предупреждений"):::open
   I100("Реализовать полноценную обработку ошибок"):::open
@@ -89,6 +89,7 @@ direction TB
 end
 
 I128 --> I127
+I115 --> I116
 I105 --> I103
 I105 --> I99
 I69 --> I98
@@ -102,6 +103,7 @@ I127 --> I68
 I125 --> I126
 I118 --> I73
 I116 --> I114
+I115 --> I114
 I111 --> I100
 I101 --> I73
 I93 --> I71
@@ -125,8 +127,8 @@ linkStyle 4 stroke:#000000,stroke-width:1px
 linkStyle 5 stroke:#000000,stroke-width:1px
 linkStyle 6 stroke:#000000,stroke-width:1px
 linkStyle 7 stroke:#000000,stroke-width:1px
+linkStyle 8 stroke:#000000,stroke-width:1px
 
-linkStyle 8 stroke:#0366d6,stroke-width:2px
 linkStyle 9 stroke:#0366d6,stroke-width:2px
 linkStyle 10 stroke:#0366d6,stroke-width:2px
 linkStyle 11 stroke:#0366d6,stroke-width:2px
@@ -137,20 +139,21 @@ linkStyle 15 stroke:#0366d6,stroke-width:2px
 linkStyle 16 stroke:#0366d6,stroke-width:2px
 linkStyle 17 stroke:#0366d6,stroke-width:2px
 linkStyle 18 stroke:#0366d6,stroke-width:2px
+linkStyle 19 stroke:#0366d6,stroke-width:2px
+linkStyle 20 stroke:#0366d6,stroke-width:2px
 
-linkStyle 19 stroke:#666666,stroke-width:4px
-linkStyle 20 stroke:#666666,stroke-width:4px
 linkStyle 21 stroke:#666666,stroke-width:4px
 linkStyle 22 stroke:#666666,stroke-width:4px
 linkStyle 23 stroke:#666666,stroke-width:4px
 linkStyle 24 stroke:#666666,stroke-width:4px
 linkStyle 25 stroke:#666666,stroke-width:4px
+linkStyle 26 stroke:#666666,stroke-width:4px
+linkStyle 27 stroke:#666666,stroke-width:4px
 
 %% Clickable links
 click M6 href "https://github.com/inat-get/inat-get/milestone/6"
 click I128 href "https://github.com/inat-get/inat-get/issues/128"
 click I127 href "https://github.com/inat-get/inat-get/issues/127"
-click I115 href "https://github.com/inat-get/inat-get/issues/115"
 click I112 href "https://github.com/inat-get/inat-get/issues/112"
 click I110 href "https://github.com/inat-get/inat-get/issues/110"
 click I90 href "https://github.com/inat-get/inat-get/issues/90"
@@ -171,6 +174,7 @@ click I72 href "https://github.com/inat-get/inat-get/issues/72"
 click I71 href "https://github.com/inat-get/inat-get/issues/71"
 click M11 href "https://github.com/inat-get/inat-get/milestone/11"
 click I116 href "https://github.com/inat-get/inat-get/issues/116"
+click I115 href "https://github.com/inat-get/inat-get/issues/115"
 click I114 href "https://github.com/inat-get/inat-get/issues/114"
 click I111 href "https://github.com/inat-get/inat-get/issues/111"
 click I100 href "https://github.com/inat-get/inat-get/issues/100"
