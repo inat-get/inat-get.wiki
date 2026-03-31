@@ -7,7 +7,6 @@ classDef closed fill:#57606a,color:#fff,stroke:#fff
 subgraph M6 ["v0.9.4 (2026-05-31)"]
   style M6 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
-  I129("Запретить пустые значения фильтров"):::open
   I128("Пофиксить работу с логами"):::open
   I127("Ручное нагрузочное тестирование и оптимизация"):::open
   I115("Добавлять обработку #40;из каждого `each`#41; в общий прогресс"):::closed
@@ -20,6 +19,7 @@ end
 subgraph M7 ["v0.9.6 (2026-08-31)"]
   style M7 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I129("Запретить пустые значения фильтров"):::open
   I105("Отрефакторить хелперы..."):::open
   I103("Реализовать запросы по охранным статусам"):::open
   I99("Четкая валидация параметров DSL-методов"):::open
@@ -97,6 +97,7 @@ I72 --> I75
 I105 --> I69
 I91 --> I66
 
+I129 --> I99
 I127 --> I68
 I125 --> I126
 I118 --> I73
@@ -135,18 +136,18 @@ linkStyle 14 stroke:#0366d6,stroke-width:2px
 linkStyle 15 stroke:#0366d6,stroke-width:2px
 linkStyle 16 stroke:#0366d6,stroke-width:2px
 linkStyle 17 stroke:#0366d6,stroke-width:2px
+linkStyle 18 stroke:#0366d6,stroke-width:2px
 
-linkStyle 18 stroke:#666666,stroke-width:4px
 linkStyle 19 stroke:#666666,stroke-width:4px
 linkStyle 20 stroke:#666666,stroke-width:4px
 linkStyle 21 stroke:#666666,stroke-width:4px
 linkStyle 22 stroke:#666666,stroke-width:4px
 linkStyle 23 stroke:#666666,stroke-width:4px
 linkStyle 24 stroke:#666666,stroke-width:4px
+linkStyle 25 stroke:#666666,stroke-width:4px
 
 %% Clickable links
 click M6 href "https://github.com/inat-get/inat-get/milestone/6"
-click I129 href "https://github.com/inat-get/inat-get/issues/129"
 click I128 href "https://github.com/inat-get/inat-get/issues/128"
 click I127 href "https://github.com/inat-get/inat-get/issues/127"
 click I115 href "https://github.com/inat-get/inat-get/issues/115"
@@ -155,6 +156,7 @@ click I110 href "https://github.com/inat-get/inat-get/issues/110"
 click I90 href "https://github.com/inat-get/inat-get/issues/90"
 click I68 href "https://github.com/inat-get/inat-get/issues/68"
 click M7 href "https://github.com/inat-get/inat-get/milestone/7"
+click I129 href "https://github.com/inat-get/inat-get/issues/129"
 click I105 href "https://github.com/inat-get/inat-get/issues/105"
 click I103 href "https://github.com/inat-get/inat-get/issues/103"
 click I99 href "https://github.com/inat-get/inat-get/issues/99"
