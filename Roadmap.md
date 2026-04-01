@@ -7,6 +7,7 @@ classDef closed fill:#57606a,color:#fff,stroke:#fff
 subgraph M6 ["v0.9.4 (2026-05-31)"]
   style M6 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I130("Проблема с отсутствующими таксонами"):::open
   I128("Пофиксить работу с логами"):::open
   I127("Ручное нагрузочное тестирование и оптимизация"):::open
   I112("Разрулить узкое место"):::closed
@@ -152,6 +153,7 @@ linkStyle 27 stroke:#666666,stroke-width:4px
 
 %% Clickable links
 click M6 href "https://github.com/inat-get/inat-get/milestone/6"
+click I130 href "https://github.com/inat-get/inat-get/issues/130"
 click I128 href "https://github.com/inat-get/inat-get/issues/128"
 click I127 href "https://github.com/inat-get/inat-get/issues/127"
 click I112 href "https://github.com/inat-get/inat-get/issues/112"
