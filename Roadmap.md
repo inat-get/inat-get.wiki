@@ -83,6 +83,7 @@ end
 subgraph M10 ["v1.2 (2027-08-31)"]
   style M10 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
+  I138("Добавить работу с GeoJSON"):::open
   I117("Подумать о кэшировании «с вычитанием»"):::open
   I97("Реализовать таксономическую группировку по заданному уровню"):::closed
   I88("Попробовать реализовать общие блочные условия"):::open
@@ -99,6 +100,7 @@ I72 --> I75
 I105 --> I69
 I91 --> I66
 
+I138 --> I86
 I129 --> I99
 I127 --> I68
 I125 --> I126
@@ -142,14 +144,15 @@ linkStyle 17 stroke:#0366d6,stroke-width:2px
 linkStyle 18 stroke:#0366d6,stroke-width:2px
 linkStyle 19 stroke:#0366d6,stroke-width:2px
 linkStyle 20 stroke:#0366d6,stroke-width:2px
+linkStyle 21 stroke:#0366d6,stroke-width:2px
 
-linkStyle 21 stroke:#666666,stroke-width:4px
 linkStyle 22 stroke:#666666,stroke-width:4px
 linkStyle 23 stroke:#666666,stroke-width:4px
 linkStyle 24 stroke:#666666,stroke-width:4px
 linkStyle 25 stroke:#666666,stroke-width:4px
 linkStyle 26 stroke:#666666,stroke-width:4px
 linkStyle 27 stroke:#666666,stroke-width:4px
+linkStyle 28 stroke:#666666,stroke-width:4px
 
 %% Clickable links
 click M6 href "https://github.com/inat-get/inat-get/milestone/6"
@@ -201,6 +204,7 @@ click I77 href "https://github.com/inat-get/inat-get/issues/77"
 click I76 href "https://github.com/inat-get/inat-get/issues/76"
 click I73 href "https://github.com/inat-get/inat-get/issues/73"
 click M10 href "https://github.com/inat-get/inat-get/milestone/10"
+click I138 href "https://github.com/inat-get/inat-get/issues/138"
 click I117 href "https://github.com/inat-get/inat-get/issues/117"
 click I97 href "https://github.com/inat-get/inat-get/issues/97"
 click I88 href "https://github.com/inat-get/inat-get/issues/88"
