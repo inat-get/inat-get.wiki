@@ -71,7 +71,7 @@ end
 subgraph M9 ["v1.0 (2027-03-31)"]
   style M9 fill:#e1f5fe,stroke:#333,stroke-width:2px
 direction TB
-  I121("Работа через прокси, включая SOCKS"):::open
+  I121("Работа через прокси, включая SOCKS"):::closed
   I118("Кэширование / мемоизация промежуточных вычислений"):::open
   I101("Реализовать docker-контейнеризацию"):::open
   I87("Добавить блочные sequel-условия"):::open
